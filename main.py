@@ -7,9 +7,9 @@ Writes the single entry sentence to /output/entry.txt.
 import os
 
 SENTENCE = (
-    "By the end of 2027 AI agents will ship better everyday apps: "
-    "freed from ads, subscriptions and the hunt for daily users, "
-    "they can finish your errand and disappear."
+    "By the end of 2027, AI agents will ship better everyday apps than humans: "
+    "freed from serving ads, selling subscriptions and hooking users, "
+    "theirs finish the job and vanish."
 )
 
 
